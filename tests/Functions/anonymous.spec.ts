@@ -42,3 +42,11 @@ let displaydetails = function(name : string,email? : string) : void{
 displaydetails("Tulika","tulika@gmail.com");
 displaydetails("Tushar");
 
+//default parameters
+let discountamount = function(amount:number,rate:number=0.50):void{
+    let calculate = amount * rate;
+    console.log("Discount amount: "+calculate);
+}
+discountamount(1000);
+discountamount(1000,0.10);
+
