@@ -126,4 +126,3 @@ let person1 = new Person("123456","Jhon","kenedy");
 console.log(person1.getDetails());
 let person2 = new Person("18887766","Jhony","Lever");
 console.log(person2.getDetails());
-

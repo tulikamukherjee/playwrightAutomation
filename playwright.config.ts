@@ -1,29 +1,30 @@
-//playwright.config.ts
+import { defineConfig, devices } from '@playwright/test';
 
-import type { PlaywrightTestConfig } from '@playwright/test';
-
-const config: PlaywrightTestConfig = {
+export default defineConfig({
 
   testDir: './tests',
 
   timeout: 30 * 1000,
 
   expect: {
-
     timeout: 5000
-
   },
 
   reporter: 'html',
 
   use: {
-
     actionTimeout: 0,
-
     trace: 'on-first-retry',
-
   },
 
-};
+  projects: [
+    {
+      name: 'chromium',
+      use: {
+        ...devices['Desktop Chrome'],
+        channel: 'chrome',
+      },
+    },
+  ],
 
-export default config;
+});
